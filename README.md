@@ -35,7 +35,7 @@ Your privacy matters. WorryBox stores all data locally on your device and does n
 
 ## Download
 
-Available on the App Store (coming soon)
+Available on the App Store 
 
 ---
 
